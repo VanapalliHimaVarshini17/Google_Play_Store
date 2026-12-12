@@ -1,0 +1,57 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints & temporary files
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.virtual_documents/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Distribution / packaging / build folders
+build/
+dist/
+develop-eggs/
+eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node dependencies (if any)
+node_modules/
+
+# Environment variables, credentials, and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.secret
+*credentials*.json
+*secrets*.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# IDE and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Excluded unrelated scratch/class notebooks
+Untitled*.ipynb
+Day*_class.ipynb
+Day*_tasks.ipynb
